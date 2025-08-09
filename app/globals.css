@@ -1,0 +1,349 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222.2 84% 4.9%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222.2 84% 4.9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221.2 83.2% 53.3%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 222.2 84% 4.9%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 224.3 76.3% 94.1%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    direction: rtl;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: Inter, "Vazirmatn", "Tahoma", sans-serif;
+    direction: rtl;
+    text-align: right;
+  }
+}
+
+/* Comprehensive RTL Support */
+* {
+  direction: inherit;
+}
+
+/* Reset Tailwind's default flex behavior for RTL */
+.flex {
+  flex-direction: row-reverse !important;
+}
+
+.flex-col {
+  flex-direction: column !important;
+}
+
+.flex-row {
+  flex-direction: row-reverse !important;
+}
+
+.flex-row-reverse {
+  flex-direction: row !important;
+}
+
+/* Grid fixes for RTL */
+.grid {
+  direction: ltr;
+}
+
+.grid > * {
+  direction: rtl;
+}
+
+/* Text alignment fixes */
+.text-left {
+  text-align: right !important;
+}
+
+.text-right {
+  text-align: left !important;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+/* Margin fixes for RTL */
+.ml-auto {
+  margin-left: unset !important;
+  margin-right: auto !important;
+}
+
+.mr-auto {
+  margin-right: unset !important;
+  margin-left: auto !important;
+}
+
+.ml-1 {
+  margin-left: unset !important;
+  margin-right: 0.25rem !important;
+}
+.ml-2 {
+  margin-left: unset !important;
+  margin-right: 0.5rem !important;
+}
+.ml-3 {
+  margin-left: unset !important;
+  margin-right: 0.75rem !important;
+}
+.ml-4 {
+  margin-left: unset !important;
+  margin-right: 1rem !important;
+}
+.ml-6 {
+  margin-left: unset !important;
+  margin-right: 1.5rem !important;
+}
+.ml-8 {
+  margin-left: unset !important;
+  margin-right: 2rem !important;
+}
+
+.mr-1 {
+  margin-right: unset !important;
+  margin-left: 0.25rem !important;
+}
+.mr-2 {
+  margin-right: unset !important;
+  margin-left: 0.5rem !important;
+}
+.mr-3 {
+  margin-right: unset !important;
+  margin-left: 0.75rem !important;
+}
+.mr-4 {
+  margin-right: unset !important;
+  margin-left: 1rem !important;
+}
+.mr-6 {
+  margin-right: unset !important;
+  margin-left: 1.5rem !important;
+}
+.mr-8 {
+  margin-right: unset !important;
+  margin-left: 2rem !important;
+}
+
+/* Padding fixes for RTL */
+.pl-1 {
+  padding-left: unset !important;
+  padding-right: 0.25rem !important;
+}
+.pl-2 {
+  padding-left: unset !important;
+  padding-right: 0.5rem !important;
+}
+.pl-3 {
+  padding-left: unset !important;
+  padding-right: 0.75rem !important;
+}
+.pl-4 {
+  padding-left: unset !important;
+  padding-right: 1rem !important;
+}
+.pl-6 {
+  padding-left: unset !important;
+  padding-right: 1.5rem !important;
+}
+.pl-8 {
+  padding-left: unset !important;
+  padding-right: 2rem !important;
+}
+
+.pr-1 {
+  padding-right: unset !important;
+  padding-left: 0.25rem !important;
+}
+.pr-2 {
+  padding-right: unset !important;
+  padding-left: 0.5rem !important;
+}
+.pr-3 {
+  padding-right: unset !important;
+  padding-left: 0.75rem !important;
+}
+.pr-4 {
+  padding-right: unset !important;
+  padding-left: 1rem !important;
+}
+.pr-6 {
+  padding-right: unset !important;
+  padding-left: 1.5rem !important;
+}
+.pr-8 {
+  padding-right: unset !important;
+  padding-left: 2rem !important;
+}
+
+/* Space between fixes for RTL */
+.space-x-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1 !important;
+  margin-right: calc(0.25rem * var(--tw-space-x-reverse)) !important;
+  margin-left: calc(0.25rem * calc(1 - var(--tw-space-x-reverse))) !important;
+}
+
+.space-x-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1 !important;
+  margin-right: calc(0.5rem * var(--tw-space-x-reverse)) !important;
+  margin-left: calc(0.5rem * calc(1 - var(--tw-space-x-reverse))) !important;
+}
+
+.space-x-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1 !important;
+  margin-right: calc(0.75rem * var(--tw-space-x-reverse)) !important;
+  margin-left: calc(0.75rem * calc(1 - var(--tw-space-x-reverse))) !important;
+}
+
+.space-x-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 1 !important;
+  margin-right: calc(1rem * var(--tw-space-x-reverse)) !important;
+  margin-left: calc(1rem * calc(1 - var(--tw-space-x-reverse))) !important;
+}
+
+/* Justify content fixes */
+.justify-start {
+  justify-content: flex-end !important;
+}
+
+.justify-end {
+  justify-content: flex-start !important;
+}
+
+.justify-between {
+  justify-content: space-between !important;
+}
+
+.justify-center {
+  justify-content: center !important;
+}
+
+/* Form elements */
+input,
+textarea,
+select {
+  text-align: right !important;
+  direction: rtl !important;
+}
+
+input[type="tel"],
+input[type="number"],
+input[type="password"],
+input[dir="ltr"] {
+  direction: ltr !important;
+  text-align: left !important;
+}
+
+/* Button text alignment */
+button {
+  text-align: center !important;
+}
+
+/* Border radius fixes */
+.rounded-l-lg {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+  border-top-right-radius: 0.5rem !important;
+  border-bottom-right-radius: 0.5rem !important;
+}
+
+.rounded-r-lg {
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+  border-top-left-radius: 0.5rem !important;
+  border-bottom-left-radius: 0.5rem !important;
+}
+
+/* Gap fixes - preserve gap behavior */
+.gap-1,
+.gap-2,
+.gap-3,
+.gap-4,
+.gap-6,
+.gap-8 {
+  direction: ltr;
+}
+
+.gap-1 > *,
+.gap-2 > *,
+.gap-3 > *,
+.gap-4 > *,
+.gap-6 > *,
+.gap-8 > * {
+  direction: rtl;
+}
+
+/* Utility classes for RTL-safe layouts */
+.rtl-flex {
+  display: flex !important;
+  flex-direction: row !important;
+}
+
+.rtl-flex-col {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.rtl-grid {
+  display: grid !important;
+  direction: ltr !important;
+}
+
+.rtl-grid > * {
+  direction: rtl !important;
+}
+
+/* Override problematic flex behaviors */
+.md\\:grid-cols-2 {
+  direction: ltr !important;
+}
+
+.md\\:grid-cols-2 > * {
+  direction: rtl !important;
+}
